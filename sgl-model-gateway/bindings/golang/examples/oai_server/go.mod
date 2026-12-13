@@ -1,8 +1,6 @@
 module oai_server
 
-go 1.24.0
-
-toolchain go1.24.10
+go 1.25
 
 replace github.com/sglang/sglang-go-grpc-sdk => ../..
 
@@ -15,7 +13,7 @@ require (
 
 require (
 	github.com/andybalholm/brotli v1.1.0 // indirect
-	github.com/klauspost/compress v1.17.9 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/stretchr/testify v1.10.0 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	go.uber.org/multierr v1.10.0 // indirect
